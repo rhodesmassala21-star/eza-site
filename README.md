@@ -11,12 +11,12 @@ hébergées n'importe où (GitHub Pages, Render, un hébergeur classique).
 
 ## 1. À remplir AVANT publication
 
-L'adresse `Ezacongo4@gmail.com` est un **texte à remplacer** : elle n'existe pas. Depuis la racine du
-dépôt :
+Adresses e-mail utilisées dans les pages :
 
-```bash
-grep -rl "Ezacongo4@gmail.com" site/ | xargs sed -i '' 's/Ezacongo4@gmail.com/VOTRE-ADRESSE/g'
-```
+- `contacts@eza-cg.com` : contact général, confidentialité et demandes de suppression de compte ;
+- `site@eza-cg.com` : questions sur le site web lui-même (page d'accueil).
+
+Vérifiez que ces deux boîtes reçoivent bien les messages avant la publication.
 
 Vérifiez aussi, dans `index.html` et `confidentialite.html` :
 
