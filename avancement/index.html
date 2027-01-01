@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Eza, l'avancement</title>
+<meta name="description" content="Le « e » se remplit à mesure que l'application Eza avance vers son lancement.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../icon-512.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Eza, l'avancement">
+<meta property="og:description" content="Le « e » se remplit à mesure que l'application Eza avance vers son lancement.">
+<meta property="og:url" content="https://rhodesmassala21-star.github.io/eza-site/avancement/">
+<meta property="og:image" content="https://rhodesmassala21-star.github.io/eza-site/avancement/images/apercu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#060404;color:#fff;color-scheme:dark;font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,48px)}p{margin:0}a{color:inherit}button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}:focus-visible{outline:3px solid #ff8a70;outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+nav{position:sticky;top:0;z-index:5;background:#060404;padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:clamp(14px,3vw,32px);height:60px}
+nav b{font:700 20px 'Space Grotesk',Inter,sans-serif;margin-right:auto}
+nav a{text-decoration:none;color:#cfc4c0;font-size:15px;line-height:44px}nav a:hover{color:#fff}
+#avancement{padding:0 max(5vw,16px) clamp(40px,6vw,80px)}
+#avancement .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;gap:clamp(16px,4vw,56px)}
+#verre{display:block;width:100%;height:auto}
+.pct{font-size:clamp(112px,17vw,212px);letter-spacing:-.06em;line-height:.86;font-variant-numeric:tabular-nums}
+.pct small{font-size:.42em;color:#ff8a70;letter-spacing:0;margin-left:.1em}
+h1{font-size:clamp(28px,3.4vw,40px);margin-top:26px}
+.sous{color:#cfc4c0;margin-top:10px;font-size:17px}
+.grp{display:grid;gap:18px;margin-top:32px}.grp div{display:flex;justify-content:space-between;font-weight:500}.grp span{color:#cfc4c0;font-weight:400}
+.grp i{display:block;height:10px;border-radius:5px;background:#2e2523;margin-top:8px;overflow:hidden}.grp i u{display:block;height:100%;border-radius:5px;background:#f02a0a;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+#echeance{background:#e01b00;padding-block:clamp(28px,4vw,48px)}
+#echeance .in{display:flex;align-items:center;gap:20px clamp(20px,4vw,56px);flex-wrap:wrap}
+#echeance .num{font-size:clamp(64px,9vw,112px)}#echeance .t{flex:1 1 280px}#echeance h2{font-size:clamp(24px,3vw,34px)}#echeance p{margin-top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:23px;border:0;font-weight:600;text-decoration:none;white-space:nowrap}
+#taches{background:#fff;color:#1c1210;color-scheme:light}
+#taches :focus-visible{outline-color:#1c1210}
+.tete{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between}
+.filtres{display:flex;background:#f4eae7;border-radius:25px;padding:4px}.filtres button{border:0;background:none;min-height:44px;padding:0 18px;border-radius:22px;font-weight:600;color:#6b5a55}
+.filtres [aria-pressed=true]{background:#1c1210;color:#fff}
+#liste h3{font-size:26px;padding:44px 0 14px;display:flex;justify-content:space-between;gap:12px;border-bottom:2px solid #1c1210}#liste h3 span{font:500 16px Inter,sans-serif;color:#6b5a55;letter-spacing:0;align-self:end}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:16px 0;border-bottom:1px solid #eadfdb}
+.coche{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center}
+.coche::before{content:"";width:28px;height:28px;border-radius:50%;border:2.5px solid #b9a8a2;display:block}
+.coche[data-fait=true]::before{border-color:#e01b00;background:#e01b00 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/20px no-repeat}
+.coche:disabled{opacity:.45;cursor:default}
+li b{font-weight:600;font-size:17px;line-height:1.35;display:block}li p{color:#6b5a55;font-size:15px}
+li em{font-style:normal;font-size:14px;font-weight:600;color:#6b5a55}li em.r0{color:#c41500}li em.r1{color:#9a4a10}
+.fait b{font-weight:500;color:#6b5a55}.vide{padding:28px 0;color:#6b5a55}
+#app{background:#060404;padding-right:0}#app .in{max-width:none;margin-left:max(0px,calc((100vw - 1180px)/2 - max(5vw,16px)))}
+#app .tete{padding-right:max(5vw,16px)}.fl{display:flex;gap:8px}.fl button{width:48px;height:48px;border-radius:50%;border:0;background:#2e2523;color:#fff;font-size:22px}.fl button:hover{background:#e01b00}
+.note{color:#cfc4c0;margin-top:12px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:32px;padding-bottom:12px;scrollbar-width:none}
+.rail img{flex:none;width:min(300px,72vw);height:auto;aspect-ratio:9/16;border-radius:26px;scroll-snap-align:start;display:block}
+footer{background:#060404;color:#cfc4c0;padding:28px max(5vw,16px) 48px;font-size:15px;border-top:1px solid #2e2523}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+[hidden]{display:none!important}
+@media(max-width:760px){#avancement .in{grid-template-columns:minmax(0,1fr);gap:0}.visuel{margin:-10px 6vw -18px}nav b{font-size:18px}nav a{font-size:14px}
+li{grid-template-columns:44px minmax(0,1fr)}.filtres{width:100%}.filtres button{flex:1;padding:0 6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav><div class="in"><b>Eza</b><a href="#avancement">Avancement</a><a href="#taches">Étapes</a><a href="#app">Application</a></div></nav>
+<header id="avancement"><div class="in">
+<div class="visuel"><svg id="verre" viewBox="70 75 660 700" role="img" aria-label="Le « e » d'Eza en verre, rempli selon l'avancement"><defs><clipPath id="niv"><path id="onde" d="M0 800H800V800H0Z"/></clipPath><linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060404" stop-opacity="0"/><stop offset="1" stop-color="#060404"/></linearGradient><linearGradient id="fc"><stop offset="0" stop-color="#060404"/><stop offset=".14" stop-color="#060404" stop-opacity="0"/><stop offset=".86" stop-color="#060404" stop-opacity="0"/><stop offset="1" stop-color="#060404"/></linearGradient></defs><image href="images/verre-vide.webp" width="800" height="800"/><image href="images/verre-plein.webp" width="800" height="800" clip-path="url(#niv)"/><rect x="69" y="650" width="662" height="126" fill="url(#fb)"/><rect x="69" y="74" width="662" height="702" fill="url(#fc)"/></svg></div>
+<div><div class="num pct"><span id="pct">0</span><small>%</small></div><h1>Eza se prépare au lancement</h1><p class="sous">Part des étapes terminées au 1er janvier 2027. Cette page présente les principales.</p><div class="grp" id="grp"></div></div>
+</div></header>
+<section class="band" id="echeance"><div class="in"><div class="num" id="jours"></div><div class="t"><h2>fonctions déjà construites</h2><p>Envoyer de l'argent, payer un commerce et gérer sa tontine, dans une seule application. Eza n'est pas encore sur l'App Store ni sur Google Play.</p></div></div></section>
+<main class="band" id="taches"><div class="in">
+<div class="tete"><h2>Les étapes</h2><div class="filtres" role="group" aria-label="Afficher"><button data-f="reste">À faire</button><button data-f="fait">Terminées</button><button data-f="tout">Toutes</button></div></div>
+<div id="liste"></div>
+</div></main>
+<section class="band" id="app"><div class="in"><div class="tete"><div><h2>L'application aujourd'hui</h2><p class="note">Écrans d'Eza au 28 décembre 2026, avec des données d'exemple.</p></div><div class="fl"><button id="prec" aria-label="Écran précédent">←</button><button id="suiv" aria-label="Écran suivant">→</button></div></div>
+<div class="rail" id="rail" tabindex="0" aria-label="Écrans de l'application"></div></div></section>
+<footer><div class="in"><span>Eza, janvier 2027</span><span>Les noms, numéros et montants des écrans sont des exemples.</span></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const G=['Application','Lancement'], R=['Urgent','Important','Ensuite'];
+const TOTAL=62; // avancement de toutes les étapes, à changer avec la liste
+const F=(g,l)=>l.map(t=>({g,t,fait:true,r:2}));
+const taches=[
+...F(0,['Envoyer, payer, demander, recharger','Tontine et ses règles','Coffres','Mon commerce et son QR code','Factures et carte à usage unique','Paiement scolaire','Reçus en PDF ou en photo',"Recherche et paiement d'un commerce",'Parrainage et parcours cadeau','Assistant Eza','Contacts et photos de profil','Réglages, thème et mode sombre','Version anglaise','Suppression du compte','Application Android']),
+{g:0,t:'Alertes sonores sur iPhone',r:1,a:"Pour être prévenu même quand l'application est fermée."},
+{g:0,t:'QR dans Apple et Google Wallet',r:2,a:'Pour montrer son QR code sans ouvrir Eza.'},
+...F(1,['Images pour les stores','Site avec la page Télécharger']),
+{g:1,t:'Conditions générales définitives',r:0,a:"Le texte final de l'application."},
+{g:1,t:'Publier sur les deux stores',r:2,a:"Eza sur l'App Store et sur Google Play."}
+].map(x=>({...x,fait:!!x.fait}));
+let filtre='reste';
+let cible=TOTAL, niveau=0, vu=0, t0=0;
+const calme=matchMedia('(prefers-reduced-motion:reduce)');
+function vague(t){ if(calme.matches){niveau=vu=cible}else{niveau+=(cible-niveau)*.045;vu=niveau}
+  const y=662-(662-113)*niveau/100; let d=`M-10 ${y}`;
+  for(let x=0;x<=800;x+=40)d+=`L${x} ${(y+(calme.matches?0:7*Math.sin(x/58+t/520)+3*Math.sin(x/31-t/700))).toFixed(1)}`;
+  $('onde').setAttribute('d',d+'V800H-10Z'); const n=Math.abs(cible-vu)<.6?cible:Math.floor(vu); if($('pct').textContent!==String(n))$('pct').textContent=n }
+let visible=true; new IntersectionObserver(e=>{visible=e[0].isIntersecting}).observe($('verre'));
+function tour(t){ if(visible&&t-t0>30){t0=t;vague(t)} if(!calme.matches)requestAnimationFrame(tour) }
+function ligne(x){ const n=!x.fait;
+  return `<li class="${x.fait?'fait':''}"><span class="coche" role="img" aria-label="${n?'À faire':'Terminée'}" data-fait="${x.fait}"></span><div><b>${esc(x.t)}</b>${n?`<p>${esc(x.a)}</p><em class="r${x.r}">${R[x.r]}</em>`:''}</div></li>`}
+function dessine(){
+  $('grp').innerHTML=G.map((g,i)=>{const l=taches.filter(x=>x.g===i),k=l.filter(x=>x.fait).length;return `<section><div>${g}<span>${k} sur ${l.length}</span></div><i><u style="width:${l.length?k/l.length*100:0}%"></u></i></section>`}).join('');
+  document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===filtre));
+  const h=G.map((g,i)=>{const l=taches.filter(x=>x.g===i&&(filtre==='tout'||x.fait===(filtre==='fait'))).sort((p,q)=>p.fait-q.fait||(p.fait?0:p.r-q.r));return l.length?`<h3>${g}<span>${l.length} étape${l.length>1?'s':''}</span></h3><ul>${l.map(ligne).join('')}</ul>`:''}).join('')||`<p class="vide">${filtre==='reste'?'Il ne reste rien à faire.':'Aucune étape terminée pour le moment.'}</p>`;
+  $('liste').innerHTML=h }
+document.querySelector('.filtres').onclick=e=>{const f=e.target.dataset.f;if(f){filtre=f;dessine()}};
+$('jours').textContent=taches.filter(x=>x.g===0&&x.fait).length;
+const noms=['accueil','envoyer','recevoir','commerce','tontine','coffres'], alts=['Accueil : le solde et les dernières transactions',"Envoyer de l'argent avec un numéro","Recevoir de l'argent avec son QR code",'Mon commerce : encaisser ses clients','La tontine entre proches','Les coffres pour mettre de côté'];
+$('rail').innerHTML=noms.map((n,i)=>`<img src="images/${i+1}-${n}.webp" width="720" height="1280" loading="lazy" alt="${esc(alts[i])}">`).join('');
+const va=s=>$('rail').scrollBy({left:s*($('rail').firstElementChild.offsetWidth+18),behavior:calme.matches?'auto':'smooth'});
+$('prec').onclick=()=>va(-1);$('suiv').onclick=()=>va(1);$('rail').onkeydown=e=>{const s={ArrowLeft:-1,ArrowRight:1}[e.key];if(s){e.preventDefault();va(s)}};
+dessine(); if(calme.matches)vague(0); requestAnimationFrame(tour);
+}
+</script>
+</body></html>
